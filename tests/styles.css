@@ -1,0 +1,46 @@
+.cache-redis-config {
+  display: block;
+}
+
+.cache-redis-config h1 {
+  font-size: 1.2em;
+  margin-top: 0.5em;
+  padding: 0.5em;
+  border-bottom: 2px solid #ccc;
+}
+
+.cache-redis-config ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cache-redis-config li {
+  padding: 1em;
+  border-bottom: 1px solid #ccc;
+}
+
+.cache-redis-config li:last-child {
+  border-bottom: none;
+}
+
+.cache-redis-config li a {
+  color: #337ab7;
+  text-decoration: none;
+}
+
+.cache-redis-config li a:hover {
+  color: #23527c;
+}
+
+.cache-redis-config li a:focus {
+  color: #23527c;
+}
+
+.cache-redis-config li a:active {
+  color: #23527c;
+}
+
+.cache-redis-config li a:visited {
+  color: #337ab7;
+}
